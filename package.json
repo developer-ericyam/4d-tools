@@ -1,0 +1,12 @@
+{
+  "name": "4d-tools",
+  "version": "0.1.0",
+  "description": "Permutations, odds and payout calculator for Malaysia and Singapore 4D",
+  "private": true,
+  "type": "module",
+  "exports": "./index.js",
+  "homepage": "https://4dlion.com",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
